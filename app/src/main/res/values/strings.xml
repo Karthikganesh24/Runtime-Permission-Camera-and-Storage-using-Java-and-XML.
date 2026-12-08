@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ex.No: 6 - Runtime Permission</string>
+    <string name="title_runtime_permission">Ex.No: 6 - Runtime Permission</string>
+    <string name="desc_runtime_permission">Demonstrating Camera and Storage runtime permissions in Android.</string>
+    <string name="btn_request_camera">Request Camera Permission</string>
+    <string name="btn_request_storage">Request Storage Permission</string>
+</resources>
